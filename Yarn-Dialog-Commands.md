@@ -15,6 +15,16 @@ will have the player say the line, and not turn until continue is pressed and th
 
 # Dialog Commands
 
+## Wait
+**wait** string **time**  
+Pauses the dialogue for a specified number of seconds, and then resumes. You can use integers (whole numbers), or decimals.  
+`<<wait 2>>`  
+
+## Stop
+**stop**  
+Immediately ends the dialogue, as though the game had reached the end of a node. Use this if you need to leave a conversation in the middle of an if statement, or a shortcut option.  
+`<<stop>>`
+
 ## Hide Dialog Box
 
 **hideBox**  
