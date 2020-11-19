@@ -1,0 +1,67 @@
+Dialog commands always start with the command name, then the target actor name (if targeting an actor), then additional parameters.
+
+If
+
+# Dialog Commands
+
+## Hide Dialog Box
+
+**hideBox**  
+Calls onHideBox UnityEvent. Used to hide the dialogue box while a dialogue is still running  
+`<<hideBox>>`
+
+## Auto Continue Dialog
+
+**autoContinue** float **time** = 0  
+Does not show the continue button, instead auto continues to the next line of dialogue.  
+time is how long in seconds to wait after the dialogue is completed to continue. Defaults to 0 seconds  
+Goes before the line that will autoContinue  
+```
+<<autoContinue .5>>
+Player:: This text will advance automatically after .5 seconds
+```
+
+## Set Text Speed
+
+**textSeed** float **speed**  
+Set text to display new character every speed seconds. if speed is < 0, reset to default text speed  
+`<<textSpeed .2>>`  
+`<<textSpeed -1>>`
+
+---
+
+# Actor Commands
+
+## Move Actor
+
+**move** string **actorName**, string **locationName**  
+Moves and actor with actorName to a location with locationName.  
+`<<move actor1 location 1>>`  
+**moveInstant** string **actorName**, string **locationName**  
+Sets the position of an actor with actorName to a location with locationName.  
+`<<moveInstant actor1 location1>>`  
+**moveWait** string **actorName**, string **locationName**  
+Moves and actor with actorName to a location with locationName, but waits until the actor as reached location to continue dialogue.  
+`<<moveWait actor1 location1>>`
+
+## Set Actor Facing Direction
+
+**face** string **actorName**, string **xDirection**, string **zDirection**  
+`<<face Player 0 1>>`  
+set facing direction for actor  
+if blank or 0 0, will follow actors move direction  
+
+`<<face Player>>`
+
+---
+
+# Misc Commands
+
+## Fade In/Out
+
+**fadeIn** string **colorName**, float **time**  
+Fade's a fullscreen panel from full colorName to transparent over time seconds  
+`<<fadeIn black 1>>`  
+**fadeOut** string **colorName**, float **time**  
+Fade's a panel from full transparent to colorName over time seconds  
+`<<fadeOut black 1>>`
