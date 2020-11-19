@@ -1,6 +1,17 @@
-Dialog commands always start with the command name, then the target actor name (if targeting an actor), then additional parameters.
+Dialog commands always start with the command name, then the target actor name (if targeting an actor), then additional parameters.  
+If you want the command to run while the dialog is happening, make sure you put the command before the new line of dialog.  
+```
+<<face Player 1 0>>
+Player:: What's over there!?
+```   
+will have the player face 1,0 while the dialog pops up, while   
+```
+Player:: What's over there!?
+<<face Player 1 0>>
+```  
+will have the player say the line, and not turn until continue is pressed and the next line of dialog appears.
 
-If
+---
 
 # Dialog Commands
 
