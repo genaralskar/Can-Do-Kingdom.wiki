@@ -81,7 +81,7 @@ if blank or 0 0, will follow actors move direction
 ## Set Camera
 
 **cam** string **cameraName**
-`<<cam testCam>>
+`<<cam testCam>>`
 transitions to cinemachine virtual camera with name cameraName
 
 **cam**
