@@ -95,8 +95,8 @@ disables camera activated from this command, usually used to return to the playe
 ## Unity Event
 
 **unityEvent** int **eventIndex**
-Invokes a UnityEvent from UnityEventCommand's array of UnityEvents. eventIndex determines which index in the array to invoke.
-Setup the events from the UnityEventCommand component on the Dialog Stuff/Dialogue Commands game object.
+Invokes a UnityEvent from UnityEventCommand's array of UnityEvents. eventIndex determines which index in the array to invoke.  
+Setup the events from the UnityEventCommand component on the Dialog Stuff/Dialogue Commands game object.  
 `<<unityEvent 1>>`
 
 ## Fade In/Out
