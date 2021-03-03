@@ -80,21 +80,21 @@ if blank or 0 0, will follow actors move direction
 
 ## Set Camera
 
-**cam** string **cameraName**
-`<<cam testCam>>`
+**cam** string **cameraName**  
+`<<cam testCam>>`  
 transitions to cinemachine virtual camera with name cameraName
 
 ## Tracking Camera
 
-**cam** **track**
-`<<cam track>>`
+**cam** **track**  
+`<<cam track>>`  
 Activates the tracking cam. This will enable a Cinemachine camera, which can be set in CameraCommand component, and set that camera's Follow and Look At targets to the transform of the current Actor. The current Actor is determined when the name is split in the DialogSplitter component.  
 This is useful for focusing on multiple characters in a dialog without having to setup/switch a lot of cameras.
 
 ## Reset Camera
 
-**cam**
-`<<cam>>`
+**cam**  
+`<<cam>>`  
 disables camera activated from this command, usually used to return to the player cam during/after dialog
 
 ---
